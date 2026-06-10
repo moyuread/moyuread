@@ -1,16 +1,66 @@
-## Hi there 👋
+# 墨鱼阅读官网 - 专业透明浏览、阅读工具 | 看小说、刷视频、刷题必备
 
-<!--
-**moyuread/moyuread** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 关于墨鱼阅读
 
-Here are some ideas to get you started:
+🔖墨鱼阅读官网：[https://moyuread.com/](https://moyuread.com/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⏬下载墨鱼阅读：[https://moyuread.com/download](https://moyuread.com/download)
+
+**墨鱼阅读**是一款电脑端网页浏览、阅读工具，可以一键将网页透明，开启鼠标移出隐藏后，还可以快速隐藏和显示界面。不管是浏览网页、看小说、刷视频，还是考公考研刷题，都非常好用。
+
+## 开启透明模式
+<img width="890" height="750" alt="image" src="https://github.com/user-attachments/assets/b97b388e-cc51-4479-bf98-176bb7872314" />
+
+## 鼠标移出隐藏
+<img width="779" height="828" alt="image" src="https://github.com/user-attachments/assets/51127b3d-b64b-412d-aefc-dc0977af5754" />
+
+## 墨鱼阅读核心功能
+
+**墨鱼阅读**提供以下核心功能：
+
+### 1. 软件透明
+无论是网页，还是用户自己上传的文件，都可以一键背景透明，只留下核心的内容，让用户专注浏览和阅读
+
+### 2. 鼠标移出隐藏
+开启鼠标移出隐藏后，鼠标放到软件位置才会显示软件，移走则自动隐藏，界面更纯净
+
+### 3. 一键最小化/退出后台
+方便用户快速将软件最小化或者直接退出后台
+
+### 4. 丰富的格式支持
+支持epub、mobi、azw3、txt、pdf以及视频等多种格式，本地文件阅读体验做的非常好
+
+### 5. 丰富的插件
+针对网页做特定的插件，优化网页浏览效果，比如一些小说网站、刷题网站等，并且插件生态越来越丰富
+
+## 墨鱼阅读使用指南
+
+### 下载与安装（推荐官网下载）
+- 官网下载中心：访问[墨鱼阅读下载中心](https://moyuread.com/download)
+- 联想应用商店：联想应用商店中搜索“墨鱼阅读”
+- 360应用商店：360应用商店中搜索墨鱼阅读
+
+  其他渠道请勿下载
+
+### 开始使用摸鱼阅读
+
+#### 1. 微信扫码登录
+墨鱼阅读目前支持微信扫码登录，首次扫码关注公众号即可自动登录。
+
+### 2. 浏览网页
+首页有热门站点，也可以添加自定义站点，网页支持多标签，并且网页访问有很多增强功能，比如隐藏滚动条、自动滚动、修改颜色等。
+
+### 3. 本地文件阅读
+底部导航栏中，切换到书架，即可新建分类，然后上传本地文件到墨鱼阅读中，进行浏览，支持多种格式，支持文字颜色、行间距、大小切换，支持全文关键词搜索。
+
+### 4. AI工具集合页
+底部导航栏中，还增加了AI工具集合页，继承了国内主流的AI工具，可以在左上角快速切换，方便办公使用。
+
+### 5. 丰富的自定义设置
+墨鱼阅读支持较为丰富的软件功能设置，比如自定义快捷键、部分功能允许自行打开或者关闭、随意更换背景色、修改默认尺寸、修改默认搜索引擎等
+
+## 联系我们
+
+- 官方网站：[https://moyuread.com/](https://moyuread.com/)
+- 客服邮箱：xiaoyu@moyusoft.com
+- 工作时间：周一至周五 9:00-18:00
