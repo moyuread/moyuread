@@ -1,5 +1,7 @@
 # 墨鱼阅读官网 - 专业透明浏览、阅读工具 | 看小说、刷视频、刷题必备
 
+<img width="64" height="64" alt="墨鱼阅读logo" src="https://github.com/user-attachments/assets/fbc6ebe3-f4b6-44b7-ba66-4c8df3f1c79c" />
+
 ## 关于墨鱼阅读
 
 🔖墨鱼阅读官网：[https://moyuread.com/](https://moyuread.com/)
@@ -8,11 +10,13 @@
 
 **墨鱼阅读**是一款电脑端网页浏览、阅读工具，可以一键将网页透明，开启鼠标移出隐藏后，还可以快速隐藏和显示界面。不管是浏览网页、看小说、刷视频，还是考公考研刷题，都非常好用。
 
-## 开启透明模式
-<img width="890" height="750" alt="image" src="https://github.com/user-attachments/assets/b97b388e-cc51-4479-bf98-176bb7872314" />
+## 菜单栏功能说明
 
-## 鼠标移出隐藏
-<img width="779" height="828" alt="image" src="https://github.com/user-attachments/assets/51127b3d-b64b-412d-aefc-dc0977af5754" />
+<img width="600" alt="墨鱼阅读菜单栏功能说明" src="https://github.com/user-attachments/assets/0e9b8a9e-ee75-4cb9-908f-baec7825b93e" />
+
+## 工具栏功能说明
+
+<img width="600" alt="墨鱼阅读工具栏功能说明" src="https://github.com/user-attachments/assets/c67427fd-654e-4019-ab9b-ca446348fa88" />
 
 ## 墨鱼阅读核心功能
 
