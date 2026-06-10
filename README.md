@@ -1,7 +1,13 @@
 # 墨鱼阅读官网 - 专业透明浏览、阅读工具 | 看小说、刷视频、刷题必备
 
-<img width="64" height="64" alt="墨鱼阅读logo" src="https://github.com/user-attachments/assets/fbc6ebe3-f4b6-44b7-ba66-4c8df3f1c79c" />
-
+<p align="center">
+  <img
+    width="128"
+    height="128"
+    alt="墨鱼阅读logo"
+    src="https://github.com/user-attachments/assets/5ea0c858-9a42-411d-af6b-4f494736364f"
+  />
+</p>
 ## 关于墨鱼阅读
 
 🔖墨鱼阅读官网：[https://moyuread.com/](https://moyuread.com/)
